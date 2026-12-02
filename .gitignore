@@ -1,0 +1,4 @@
+*.pth
+data/
+kaggle.json
+__pycache__/
